@@ -17,6 +17,7 @@
             rustc
             cargo
             rust-analyzer
+            just
           ];
         };
       }
