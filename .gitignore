@@ -1,6 +1,8 @@
 # direnv
 .direnv/
 
+# env
+.env
 
 # Added by cargo
 
