@@ -5,6 +5,37 @@ edition = "2024"
 
 [dependencies]
 async-trait = "0.1.89"
+chrono = "0.4"
 job = "0.6.3"
+rand = "0.8"
 serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0"
 tokio = { version = "1.49.0", features = ["full"] }
+
+[[bin]]
+name = "jobs-playground"
+path = "src/main.rs"
+
+[[bin]]
+name = "retry_demo"
+path = "src/bin/retry_demo.rs"
+
+[[bin]]
+name = "periodic_demo"
+path = "src/bin/periodic_demo.rs"
+
+[[bin]]
+name = "unique_demo"
+path = "src/bin/unique_demo.rs"
+
+[[bin]]
+name = "fanout_demo"
+path = "src/bin/fanout_demo.rs"
+
+[[bin]]
+name = "scheduled_demo"
+path = "src/bin/scheduled_demo.rs"
+
+[[bin]]
+name = "stateful_demo"
+path = "src/bin/stateful_demo.rs"
